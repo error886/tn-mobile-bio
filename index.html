@@ -206,6 +206,31 @@
   .pt-foot{padding:0 14px 14px}
   .pt-foot .note{margin-top:0}
 
+  /* ===== Gia hạn sim KT ===== */
+  .gh-top{display:flex;align-items:center;gap:8px;margin:-4px 0 12px;flex-wrap:wrap}
+  .gh-kt{font-size:12px;font-weight:900;color:#fff;background:#111;padding:3px 10px;border-radius:999px;letter-spacing:.3px}
+  .gh-kt b{color:#E60012}
+  .gh-tag{font-size:11.5px;font-weight:800;color:var(--rust);background:#FFE9D6;padding:3px 10px;border-radius:999px}
+  .gh-list{display:grid;gap:10px}
+  .gh{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 12px 11px;overflow:hidden}
+  .gh::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--metal)}
+  .gh .no{grid-row:span 2;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--metal);color:#fff;font-weight:900;font-size:18px;box-shadow:0 5px 12px rgba(217,65,26,.3)}
+  .gh .pr{display:flex;align-items:baseline;gap:4px 8px;flex-wrap:wrap;padding-right:38px}
+  .gh .now{font-size:21px;font-weight:900;color:var(--deep);line-height:1.1}
+  .gh .now small{font-size:11px;font-weight:700;color:var(--muted)}
+  .gh .old{font-size:12.5px;font-weight:700;color:var(--muted);text-decoration:line-through}
+  .gh .off{font-size:10.5px;font-weight:900;color:#fff;background:var(--deep);padding:2px 7px;border-radius:999px}
+  .gh .net{position:absolute;top:10px;right:10px;font-size:11px;font-weight:900;color:#fff;background:var(--night);padding:2px 8px;border-radius:7px}
+  .gh .net.g5{background:var(--metal)}
+  .gh ul{display:flex;flex-wrap:wrap;gap:4px 10px}
+  .gh li{list-style:none;font-size:12px;line-height:1.35;color:var(--ink);padding-left:12px;position:relative}
+  .gh li::before{content:"";position:absolute;left:0;top:6px;width:6px;height:6px;border-radius:50%;background:var(--orange)}
+  .gh li b{color:var(--rust)}
+  .gh-note{margin-top:12px;background:#FFF1E2;border:1px dashed var(--orange);border-radius:14px;padding:10px 12px}
+  .gh-note h4{font-size:12.5px;font-weight:900;color:var(--rust);margin-bottom:4px}
+  .gh-note li{list-style:none;font-size:12px;line-height:1.45;color:var(--ink);padding-left:16px;position:relative;margin-top:3px}
+  .gh-note li::before{content:"!";position:absolute;left:0;top:2px;width:11px;height:11px;border-radius:50%;background:var(--deep);color:#fff;font-size:8.5px;font-weight:900;display:grid;place-items:center}
+
   /* ===== WiFi ===== */
   .wifi{position:relative;overflow:hidden;border-radius:var(--radius);background:linear-gradient(160deg,var(--night-2),var(--night));color:#fff;padding:18px}
   .wifi .hex{opacity:.08}
@@ -409,6 +434,30 @@
     <div class="row-btns">
       <button class="btn brand" type="button" data-sheet="zaloSheet">Đăng ký sim</button>
       <button class="btn ghost" type="button" data-zoom="assets/sim-poster.webp" data-cap="Bảng gói cước sim Tâm Nguyễn Mobile">Xem bảng giá</button>
+    </div>
+  </section>
+
+  <section class="reveal" id="giahansim">
+    <h2 class="h2">Gia hạn sim · gói siêu khuyến mãi</h2>
+    <div class="gh-top"><span class="gh-kt"><b>kt</b> 5G</span><span class="gh-tag">#giahansim</span><span class="gh-tag">Giá tốt – ưu đãi khủng</span></div>
+    <div class="gh-list">
+      <div class="gh"><span class="no">1</span><span class="net">3G</span><div class="pr"><span class="now">15.950₩<small>/tháng</small></span><span class="old">39.000₩</span><span class="off">-59%</span></div><ul><li>200 phút gọi + 200 SMS</li><li><b>1GB</b> tốc độ cao</li><li>+1Mbps không giới hạn</li></ul></div>
+      <div class="gh"><span class="no">2</span><span class="net">4G</span><div class="pr"><span class="now">23.450₩<small>/tháng</small></span><span class="old">49.000₩</span><span class="off">-52%</span></div><ul><li>200 phút gọi + 200 SMS</li><li><b>3GB</b> tốc độ cao</li><li>+3Mbps không giới hạn</li></ul></div>
+      <div class="gh"><span class="no">3</span><span class="net g5">5G</span><div class="pr"><span class="now">28.750₩<small>/tháng</small></span><span class="old">59.000₩</span><span class="off">-51%</span></div><ul><li>200 phút gọi + 200 SMS</li><li><b>5GB</b> tốc độ cao</li><li>+5Mbps không giới hạn</li></ul></div>
+      <div class="gh"><span class="no">4</span><span class="net g5">5G</span><div class="pr"><span class="now">36.250₩<small>/tháng</small></span><span class="old">69.000₩</span><span class="off">-47%</span></div><ul><li>200 phút gọi + 200 SMS</li><li><b>110GB</b> tốc độ cao</li><li>+5Mbps không giới hạn</li></ul></div>
+      <div class="gh"><span class="no">5</span><span class="net g5">5G</span><div class="pr"><span class="now">46.500₩<small>/tháng</small></span><span class="old">90.000₩</span><span class="off">-48%</span></div><ul><li>200 phút gọi + 200 SMS</li><li>Data tốc độ cao <b>không giới hạn</b></li></ul></div>
+    </div>
+    <div class="gh-note">
+      <h4>Lưu ý</h4>
+      <ul>
+        <li>Phí sim 7.700₩ trừ thẳng tháng đầu tiên.</li>
+        <li>Hợp đồng 1 năm. Đổi, huỷ, cắt sim trước hạn sẽ bị phạt.</li>
+        <li>Sau 1 năm cần gia hạn cước tiếp để được hưởng khuyến mãi.</li>
+      </ul>
+    </div>
+    <div class="row-btns">
+      <button class="btn brand" type="button" data-sheet="zaloSheet">Gia hạn ngay</button>
+      <button class="btn ghost" type="button" data-zoom="assets/giahan-poster.webp" data-cap="Gói cước gia hạn sim KT – Tâm Nguyễn Mobile">Xem bảng giá</button>
     </div>
   </section>
 
