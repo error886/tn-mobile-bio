@@ -1,0 +1,696 @@
+{
+ "rev": 1,
+ "settings": {
+  "fanpage": "https://www.facebook.com/share/1FQ3YDHGtS/?mibextid=wwXIfr",
+  "phone1": "010 8185 9168",
+  "phone2": "010 2990 1866",
+  "zalo": "0976 098 395",
+  "addr_name": "TN telecom 10호점",
+  "addr": "경북 영주시 구성로 387",
+  "sims": [
+   {
+    "price": "14.900",
+    "call": "200 phút gọi + 100 tin nhắn",
+    "data": "5GB tốc độ cao",
+    "after": "+1Mbps không giới hạn",
+    "hot": false
+   },
+   {
+    "price": "18.500",
+    "call": "Nghe gọi, nhắn tin miễn phí",
+    "data": "7GB tốc độ cao",
+    "after": "+1Mbps không giới hạn",
+    "hot": false
+   },
+   {
+    "price": "22.900",
+    "call": "Nghe gọi, nhắn tin miễn phí",
+    "data": "10GB tốc độ cao",
+    "after": "+1Mbps không giới hạn",
+    "hot": true
+   },
+   {
+    "price": "27.200",
+    "call": "100 phút gọi + 100 tin nhắn",
+    "data": "15GB tốc độ cao",
+    "after": "+3Mbps không giới hạn",
+    "hot": false
+   },
+   {
+    "price": "34.900",
+    "call": "Nghe gọi, nhắn tin miễn phí",
+    "data": "2GB/ngày + 11GB/tháng",
+    "after": "+3Mbps không giới hạn",
+    "hot": false
+   },
+   {
+    "price": "41.900",
+    "call": "Nghe gọi, nhắn tin miễn phí",
+    "data": "5GB mỗi ngày",
+    "after": "+5Mbps không giới hạn",
+    "hot": false
+   }
+  ],
+  "sim_note": "Hợp đồng sử dụng sim 246 ngày. Phí sim và phí hoà mạng phát sinh ở tháng đầu tiên khi đăng ký.",
+  "sim_poster": "/assets/sim-poster.webp",
+  "renews": [
+   {
+    "net": "3G",
+    "price": "15.950",
+    "old": "39.000",
+    "call": "200 phút gọi + 200 SMS",
+    "data": "*1GB* tốc độ cao",
+    "after": "+1Mbps không giới hạn"
+   },
+   {
+    "net": "4G",
+    "price": "23.450",
+    "old": "49.000",
+    "call": "200 phút gọi + 200 SMS",
+    "data": "*3GB* tốc độ cao",
+    "after": "+3Mbps không giới hạn"
+   },
+   {
+    "net": "5G",
+    "price": "28.750",
+    "old": "59.000",
+    "call": "200 phút gọi + 200 SMS",
+    "data": "*5GB* tốc độ cao",
+    "after": "+5Mbps không giới hạn"
+   },
+   {
+    "net": "5G",
+    "price": "36.250",
+    "old": "69.000",
+    "call": "200 phút gọi + 200 SMS",
+    "data": "*110GB* tốc độ cao",
+    "after": "+5Mbps không giới hạn"
+   },
+   {
+    "net": "5G",
+    "price": "46.500",
+    "old": "90.000",
+    "call": "200 phút gọi + 200 SMS",
+    "data": "Data tốc độ cao *không giới hạn*",
+    "after": ""
+   }
+  ],
+  "renew_notes": [
+   "Phí sim 7.700₩ trừ thẳng tháng đầu tiên.",
+   "Hợp đồng 1 năm. Đổi, huỷ, cắt sim trước hạn sẽ bị phạt.",
+   "Sau 1 năm cần gia hạn cước tiếp để được hưởng khuyến mãi."
+  ],
+  "renew_poster": "/assets/giahan-poster.webp",
+  "wifi_gift": "Tặng 6 tháng cước mạng",
+  "wifis": [
+   {
+    "speed": "100M",
+    "price": "22.000"
+   },
+   {
+    "speed": "500M",
+    "price": "33.000"
+   }
+  ],
+  "wifi_poster": "/assets/wifi-poster.webp",
+  "promos": [
+   "Hỗ trợ nhiệt tình – nhanh gọn – giá tốt",
+   "Đổi máy cũ *lên đời*, điện thoại – iPad – MacBook *giá tốt*",
+   "Làm sim chính chủ *nhanh gọn*, đủ 3 nhà mạng SK · KT · U+",
+   "Sửa *iPhone lấy ngay*: thay pin, thay màn tại chỗ"
+  ]
+ },
+ "products": [
+  {
+   "id": "tn001",
+   "cat": "iphone",
+   "name": "iPhone 18 Pro Max",
+   "spec": "2 màu hot Xanh · Đỏ, có máy sẵn",
+   "note": "",
+   "price": "",
+   "tag": "Hot",
+   "color": "",
+   "img": "/assets/sp/ip18pm.webp",
+   "featured": false
+  },
+  {
+   "id": "tn002",
+   "cat": "iphone",
+   "name": "iPhone 17 Pro Max",
+   "spec": "Màu Bạc · 256GB & 512GB, giao ngay",
+   "note": "",
+   "price": "",
+   "tag": "Sẵn hàng",
+   "color": "",
+   "img": "/assets/sp/ip17pm.webp",
+   "featured": false
+  },
+  {
+   "id": "tn003",
+   "cat": "ipad",
+   "name": "iPad Pro M4 13\"",
+   "spec": "256GB bản SIM, máy gần như mới",
+   "note": "",
+   "price": "",
+   "tag": "Like new",
+   "color": "",
+   "img": "/assets/sp/ipadpro.webp",
+   "featured": false
+  },
+  {
+   "id": "tn004",
+   "cat": "samsung",
+   "name": "Galaxy A17",
+   "spec": "Hàng mới về, giá mềm cho học sinh – sinh viên",
+   "note": "",
+   "price": "",
+   "tag": "Mới",
+   "color": "",
+   "img": "/assets/sp/a17.webp",
+   "featured": false
+  },
+  {
+   "id": "tn005",
+   "cat": "samsung",
+   "name": "Samsung Galaxy",
+   "spec": "S23 FE, Wide8, A12… máy đẹp, pin trâu",
+   "note": "",
+   "price": "",
+   "tag": "Giá tốt",
+   "color": "",
+   "img": "/assets/sp/galaxy.webp",
+   "featured": false
+  },
+  {
+   "id": "tn006",
+   "cat": "iphone",
+   "name": "iPhone cũ đẹp",
+   "spec": "14 Pro Max… ngoại hình sáng, dùng mượt",
+   "note": "",
+   "price": "",
+   "tag": "Tuyển chọn",
+   "color": "",
+   "img": "/assets/sp/iphone-used.webp",
+   "featured": false
+  },
+  {
+   "id": "tn007",
+   "cat": "ipad",
+   "name": "iPad & phụ kiện",
+   "spec": "Kèm cường lực, ốp lưng, tư vấn tận tình",
+   "note": "",
+   "price": "",
+   "tag": "Combo",
+   "color": "",
+   "img": "/assets/sp/ipad-acc.webp",
+   "featured": false
+  }
+ ],
+ "repair": {
+  "series": [
+   [
+    "X",
+    "iPhone X",
+    [
+     "X",
+     "XS",
+     "XR",
+     "XS Max"
+    ]
+   ],
+   [
+    "11",
+    "iPhone 11",
+    [
+     "11",
+     "11 Pro",
+     "11 Pro Max"
+    ]
+   ],
+   [
+    "12",
+    "iPhone 12",
+    [
+     "12 mini",
+     "12",
+     "12 Pro",
+     "12 Pro Max"
+    ]
+   ],
+   [
+    "13",
+    "iPhone 13",
+    [
+     "13 mini",
+     "13",
+     "13 Pro",
+     "13 Pro Max"
+    ]
+   ],
+   [
+    "14",
+    "iPhone 14",
+    [
+     "14",
+     "14 Plus",
+     "14 Pro",
+     "14 Pro Max"
+    ]
+   ],
+   [
+    "15",
+    "iPhone 15",
+    [
+     "15",
+     "15 Plus",
+     "15 Pro",
+     "15 Pro Max"
+    ]
+   ],
+   [
+    "16",
+    "iPhone 16",
+    [
+     "16",
+     "16 Plus",
+     "16 Pro",
+     "16 Pro Max"
+    ]
+   ],
+   [
+    "iPad",
+    "iPad",
+    [
+     "Air 4",
+     "Air 5",
+     "Air 6",
+     "mini 6",
+     "Gen 10",
+     "Pro 11\" 2018",
+     "Pro 11\" 2020",
+     "Pro 11\" M1/M2",
+     "Pro 11\" M4",
+     "Pro 13\" M4"
+    ]
+   ]
+  ],
+  "iphone": {
+   "X": {
+    "pin": 30,
+    "kinh": 60,
+    "cu": 75,
+    "lcd": 130,
+    "lcdc": 110,
+    "sac": 60,
+    "face": 50,
+    "cam": 45,
+    "lung": 80,
+    "main": "70-100"
+   },
+   "XS": {
+    "pin": 35,
+    "kinh": 55,
+    "cu": 75,
+    "lcd": 130,
+    "lcdc": 110,
+    "sac": 60,
+    "face": 55,
+    "cam": 45,
+    "lung": 80,
+    "main": "70-100"
+   },
+   "XR": {
+    "pin": 35,
+    "kinh": 55,
+    "cu": 75,
+    "lcd": 120,
+    "lcdc": 110,
+    "sac": 65,
+    "face": 55,
+    "cam": 45,
+    "lung": 80,
+    "main": "70-100"
+   },
+   "XS Max": {
+    "pin": 40,
+    "kinh": 75,
+    "cu": 90,
+    "lcd": 170,
+    "lcdc": 110,
+    "sac": 65,
+    "face": 55,
+    "cam": 45,
+    "lung": 80,
+    "main": "80-150"
+   },
+   "11": {
+    "pin": 40,
+    "kinh": 65,
+    "cu": 85,
+    "lcd": 130,
+    "lcdc": 100,
+    "sac": 65,
+    "face": 65,
+    "cam": 45,
+    "lung": 80,
+    "main": "80-150"
+   },
+   "11 Pro": {
+    "pin": 45,
+    "kinh": 70,
+    "cu": 95,
+    "lcd": 150,
+    "lcdc": 115,
+    "sac": 90,
+    "face": 65,
+    "cam": 45,
+    "lung": 80,
+    "main": "80-150"
+   },
+   "11 Pro Max": {
+    "pin": 50,
+    "kinh": 75,
+    "cu": 100,
+    "lcd": 150,
+    "lcdc": 120,
+    "sac": 90,
+    "face": 65,
+    "cam": 45,
+    "lung": 85,
+    "main": "80-180"
+   },
+   "12 mini": {
+    "pin": 40,
+    "kinh": 75,
+    "cu": 110,
+    "lcd": 130,
+    "lcdc": 140,
+    "sac": 80,
+    "face": 70,
+    "cam": 50,
+    "lung": 85,
+    "main": "110-180"
+   },
+   "12": {
+    "pin": 50,
+    "kinh": 80,
+    "cu": 90,
+    "lcd": 150,
+    "lcdc": 130,
+    "sac": 75,
+    "face": 70,
+    "cam": 50,
+    "lung": 85,
+    "main": "110-180"
+   },
+   "12 Pro": {
+    "pin": 50,
+    "kinh": 80,
+    "cu": 90,
+    "lcd": 150,
+    "lcdc": 130,
+    "sac": 80,
+    "face": 70,
+    "cam": 50,
+    "lung": 90,
+    "main": "110-180"
+   },
+   "12 Pro Max": {
+    "pin": 50,
+    "kinh": 90,
+    "cu": 110,
+    "lcd": 250,
+    "lcdc": 150,
+    "sac": 85,
+    "face": 70,
+    "cam": 50,
+    "lung": 100,
+    "main": "110-230"
+   },
+   "13 mini": {
+    "pin": 40,
+    "kinh": 80,
+    "cu": null,
+    "lcd": 220,
+    "lcdc": 150,
+    "sac": 75,
+    "face": 80,
+    "cam": 50,
+    "lung": 95,
+    "main": "100-230"
+   },
+   "13": {
+    "pin": 50,
+    "kinh": 80,
+    "cu": null,
+    "lcd": 170,
+    "lcdc": 140,
+    "sac": 75,
+    "face": 80,
+    "cam": 50,
+    "lung": 100,
+    "main": "100-230"
+   },
+   "13 Pro": {
+    "pin": 60,
+    "kinh": 90,
+    "cu": null,
+    "lcd": 280,
+    "lcdc": 170,
+    "sac": 80,
+    "face": 80,
+    "cam": 50,
+    "lung": 100,
+    "main": "130-230"
+   },
+   "13 Pro Max": {
+    "pin": 60,
+    "kinh": 90,
+    "cu": null,
+    "lcd": 290,
+    "lcdc": 190,
+    "sac": 80,
+    "face": 80,
+    "cam": 50,
+    "lung": 110,
+    "main": "130-230"
+   },
+   "14": {
+    "pin": 60,
+    "kinh": 90,
+    "cu": null,
+    "lcd": 180,
+    "lcdc": 150,
+    "sac": 90,
+    "face": 90,
+    "cam": 60,
+    "lung": 100,
+    "main": "130-230"
+   },
+   "14 Plus": {
+    "pin": 60,
+    "kinh": 90,
+    "cu": null,
+    "lcd": 210,
+    "lcdc": 160,
+    "sac": 90,
+    "face": 90,
+    "cam": 60,
+    "lung": 100,
+    "main": "130-230"
+   },
+   "14 Pro": {
+    "pin": 60,
+    "kinh": 100,
+    "cu": null,
+    "lcd": 310,
+    "lcdc": 240,
+    "sac": 95,
+    "face": 90,
+    "cam": 60,
+    "lung": 110,
+    "main": "180-280"
+   },
+   "14 Pro Max": {
+    "pin": 70,
+    "kinh": 100,
+    "cu": null,
+    "lcd": 450,
+    "lcdc": 270,
+    "sac": 100,
+    "face": 90,
+    "cam": 60,
+    "lung": 110,
+    "main": "180-280"
+   },
+   "15": {
+    "pin": 50,
+    "kinh": 90,
+    "cu": null,
+    "lcd": 255,
+    "lcdc": null,
+    "sac": 95,
+    "face": 100,
+    "cam": 60,
+    "lung": 105,
+    "main": "130-230"
+   },
+   "15 Plus": {
+    "pin": 50,
+    "kinh": 90,
+    "cu": null,
+    "lcd": 250,
+    "lcdc": null,
+    "sac": 110,
+    "face": 100,
+    "cam": 60,
+    "lung": 105,
+    "main": "130-230"
+   },
+   "15 Pro": {
+    "pin": 70,
+    "kinh": 100,
+    "cu": null,
+    "lcd": 400,
+    "lcdc": 270,
+    "sac": 100,
+    "face": 110,
+    "cam": 60,
+    "lung": 110,
+    "main": "180-330"
+   },
+   "15 Pro Max": {
+    "pin": 70,
+    "kinh": 100,
+    "cu": null,
+    "lcd": 450,
+    "lcdc": 290,
+    "sac": 110,
+    "face": 110,
+    "cam": 60,
+    "lung": 110,
+    "main": "180-330"
+   },
+   "16": {
+    "pin": null,
+    "kinh": 100,
+    "cu": null,
+    "lcd": 380,
+    "lcdc": null,
+    "sac": null,
+    "face": 110,
+    "cam": 60,
+    "lung": 120,
+    "main": "130-230"
+   },
+   "16 Plus": {
+    "pin": null,
+    "kinh": 100,
+    "cu": null,
+    "lcd": 440,
+    "lcdc": null,
+    "sac": null,
+    "face": 110,
+    "cam": 60,
+    "lung": 120,
+    "main": "130-230"
+   },
+   "16 Pro": {
+    "pin": null,
+    "kinh": 120,
+    "cu": null,
+    "lcd": 430,
+    "lcdc": null,
+    "sac": null,
+    "face": 110,
+    "cam": 60,
+    "lung": 130,
+    "main": "180-330"
+   },
+   "16 Pro Max": {
+    "pin": null,
+    "kinh": 120,
+    "cu": null,
+    "lcd": 550,
+    "lcdc": null,
+    "sac": null,
+    "face": 110,
+    "cam": 60,
+    "lung": 130,
+    "main": "180-330"
+   }
+  },
+  "ipad": {
+   "Air 4": {
+    "lcd": 260,
+    "kinh": 130,
+    "cu": 160,
+    "pin": 110,
+    "main": "150-200"
+   },
+   "Air 5": {
+    "lcd": 260,
+    "kinh": 130,
+    "cu": 160,
+    "pin": 110,
+    "main": "130-180"
+   },
+   "Air 6": {
+    "lcd": 300,
+    "kinh": 130,
+    "cu": 180,
+    "pin": 120,
+    "main": "130-180"
+   },
+   "mini 6": {
+    "lcd": 330,
+    "kinh": 130,
+    "cu": 170,
+    "pin": 120,
+    "main": "130-180"
+   },
+   "Gen 10": {
+    "lcd": 260,
+    "kinh": 70,
+    "cu": null,
+    "pin": 120,
+    "main": "130-180"
+   },
+   "Pro 11\" 2018": {
+    "lcd": 280,
+    "kinh": 130,
+    "cu": 170,
+    "pin": 120,
+    "main": "130-180"
+   },
+   "Pro 11\" 2020": {
+    "lcd": 280,
+    "kinh": 130,
+    "cu": 170,
+    "pin": 120,
+    "main": "130-280"
+   },
+   "Pro 11\" M1/M2": {
+    "lcd": 280,
+    "kinh": 110,
+    "cu": 150,
+    "pin": 100,
+    "main": "130-280"
+   },
+   "Pro 11\" M4": {
+    "lcd": 650,
+    "kinh": 150,
+    "cu": 200,
+    "pin": 100,
+    "main": "180-330"
+   },
+   "Pro 13\" M4": {
+    "lcd": 630,
+    "kinh": null,
+    "cu": null,
+    "pin": null,
+    "main": "180-330"
+   }
+  }
+ }
+}
